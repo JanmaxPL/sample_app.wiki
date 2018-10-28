@@ -34,8 +34,20 @@ Zatem:
 
  ## [7.1.2]
 
-> 1.Using embedded Ruby, add the created_at and updated_at “magic column” attributes to the user show page from Listing 7.4.
-> 2.Using embedded Ruby, add Time.now to the user show page. What happens when you refresh the browser?
+> 1.Using embedded Ruby, add the created_at and updated_at “magic column” attributes to the user show page from Listing 7.4.<
+
+    <%= @user.name %> <br />
+    <%= @user.email %> <br />
+    Created at: <%= @user.created_at %> <br />
+    Updated at: <%= @user.updated_at %>
+
+![Dziala !](https://i.imgur.com/f8Uf3oe.jpg)
+
+> 2.Using embedded Ruby, add Time.now to the user show page. What happens when you refresh the browser?<
+    
+    Time now: <%= Time.now %>
+    Czas się odświeża wraz z odświeżeniem strony.
+
 
 
 
