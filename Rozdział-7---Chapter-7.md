@@ -76,4 +76,19 @@ What is the MD5 hash associated with the image? <
 
     Oba kody są poprawne, ten z 7.13 jest uproszczony, kolejne wersje Ruby dążą do minimalizacji liczby kodu. 
 
+## Sekcja 7.2.1
+
+> 1.In Listing 7.15, replace :name with :nome. What error message do you get as a result?
+ 
+    ActionView::Template::Error (undefined method `nome' for #<User:0x007f5b10986a80>
+    Did you mean?  name):
+    
+> 2.Confirm by replacing all occurrences of f with foobar that the name of the block variable is irrelevant as far as the result is concerned. Why might foobar nevertheless be a bad choice?
+
+>2. Potwierdź, zastępując wszystkie wystąpienia f foobar, że nazwa zmiennej bloku jest nieistotna w odniesieniu do wyniku. Dlaczego foobar może być złym wyborem?
+
+    Działa poprawnie, stosowanie słówka foobar zamiast f mija się z celem z dwóch powodów:
+    - po co stosować nazwę dłuższą, jak można zastąpić ja krótsza, niweluje to ilość błędów.
+    - słówka foobar nie pasuje do kontekstu wykonywanej funkcji.
+
 
