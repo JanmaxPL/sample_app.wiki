@@ -6,9 +6,9 @@ Zatem:
 <b> #hello world! </b>
 
 ------------------------------------------
-# [Chapter 7](<https://github.com/>)
+# Rozdział 7
 
-## [7.1.1](<https://github.com/>)
+## Sekcja 7.1.1
 > 1. Visit /about in your browser and use the debug information to determine the controller and action of the params hash.
 
     _--- !ruby/object:ActionController::Parameters 
@@ -32,7 +32,7 @@ Zatem:
     >puts user.attributes
     #TEN SAM WYNIK ZBITY
 
- ## [7.1.2]
+ ## Sekcja 7.1.2
 
 > 1.Using embedded Ruby, add the created_at and updated_at “magic column” attributes to the user show page from Listing 7.4.<
 
@@ -48,6 +48,32 @@ Zatem:
     Time now: <%= Time.now %>
     Czas się odświeża wraz z odświeżeniem strony.
 
+## Sekcja 7.1.3
 
+> 1.With the debugger in the show action as in Listing 7.6, hit /users/1. Use puts to display the value of the YAML form of the params hash. Hint: Refer to the relevant exercise in Section 7.1.1.1. How does it compare to the debug information shown by the debug method in the site template? <
+
+    Nie ma różnicy <?
+
+> 2.Put the debugger in the User new action and hit /users/new. What is the value of @user?<
+  
+    Strona /users/new przekierowuje do do sekcji Sign up.
+    Wartość @user to prawdopodobnie nil. 
+
+## Sekcja 7.1.4
+
+> 1.Associate a Gravatar with your primary email address if you haven’t already. 
+What is the MD5 hash associated with the image? <
+
+    Tworzy nam się kodzik typu: // "f9879d71855b5ff21e4963273a886bfc"
+    Tylko nie wiem gdzie można użyć komendy echo żeby to wygenerować (wg. dokumentacji)
+    http://en.gravatar.com/site/implement/hash/
+
+> 2.Verify that the code in Listing 7.12 allows the gravatar_for helper defined in Section 7.1.4 to take an optional size parameter, allowing code like gravatar_for user, size: 50 in the view. (We’ll put this improved helper to use in Section 10.3.1.)<
+
+    zweryfikowane
+
+> 3.The options hash used in the previous exercise is still commonly used, but as of Ruby 2.0 we can use keyword arguments instead. Confirm that the code in Listing 7.13 can be used in place of Listing 7.12. What are the diffs between the two?<
+
+    Oba kody są poprawne, ten z 7.13 jest uproszczony, kolejne wersje Ruby dążą do minimalizacji liczby kodu. 
 
 
