@@ -94,6 +94,7 @@ What is the MD5 hash associated with the image? <
 ## Sekcja 7.3.3
 
 > 1.Confirm by changing the minimum length of passwords to 5 that the error message updates automatically as well.
+
     # Trzeba edytować plik *user.rb*
     # Po zapisaniu i odświeżeniu działa zgodnie z oczekiwaniami:
     > Password confirmation doesn't match Password
