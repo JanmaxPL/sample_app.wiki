@@ -91,4 +91,19 @@ What is the MD5 hash associated with the image? <
     - po co stosować nazwę dłuższą, jak można zastąpić ja krótsza, niweluje to ilość błędów.
     - słówka foobar nie pasuje do kontekstu wykonywanej funkcji.
 
+## Sekcja 7.3.3
+
+> 1.Confirm by changing the minimum length of passwords to 5 that the error message updates automatically as well.
+    # Trzeba edytować plik *user.rb*
+    # Po zapisaniu i odświeżeniu działa zgodnie z oczekiwaniami:
+    > Password confirmation doesn't match Password
+    > Password is too short (minimum is 5 characters)
+
+> 2.How does the URL on the unsubmitted signup form (Figure 7.12) compare to the URL for a submitted signup form (Figure 7.18)? Why don’t they match?
+
+> 2.W jaki sposób adres URL w niepodpisanym formularzu rejestracyjnym (rysunek 7.12) jest porównywany z adresem URL przesłanego formularza rejestracji (rysunek 7.18)? Dlaczego nie pasują?
+
+    Początkowo adres z końcówką /users jest nie dostępny (nie ma przypisanej odpowiedniej akcji)
+    Dopiero po wypełnieniu formularza w /signup strona przekierowuje nas do strony /users
+
 
