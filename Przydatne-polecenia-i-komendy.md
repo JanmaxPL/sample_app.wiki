@@ -17,4 +17,7 @@ Przydatne komendy warte utrwalenia, przykłady użycia i opis.
     user.save
     >> Error
     user.errors.full_messages    
+
+## User.count
+    # Zwraca liczbę użytkowników
     
