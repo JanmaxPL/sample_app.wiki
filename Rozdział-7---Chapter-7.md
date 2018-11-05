@@ -107,4 +107,18 @@ What is the MD5 hash associated with the image? <
     Początkowo adres z końcówką /users jest nie dostępny (nie ma przypisanej odpowiedniej akcji)
     Dopiero po wypełnieniu formularza w /signup strona przekierowuje nas do strony /users
 
+## Sekcja 7.3.4
 
+   Testy
+
+## Sekcja 7.4.1
+
+> 1.Using the Rails console, verify that a user is in fact created when submitting valid information.
+
+     # Po wypełnieniu formularza i sprawdzeniu uztkownikow liczba zwieksszyla sie o +1
+     User.count
+     >> 2
+
+> 2.Confirm by updating Listing 7.28 and submitting a valid user that redirect_to user_url(@user) has the same effect as redirect_to @user.
+
+     Po stworzeniu nowego użytkownika przekierowuje do profilu, jest ok
