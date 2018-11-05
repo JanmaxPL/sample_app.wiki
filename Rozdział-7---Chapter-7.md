@@ -122,3 +122,21 @@ What is the MD5 hash associated with the image? <
 > 2.Confirm by updating Listing 7.28 and submitting a valid user that redirect_to user_url(@user) has the same effect as redirect_to @user.
 
      Po stworzeniu nowego użytkownika przekierowuje do profilu, jest ok
+
+## Sekcja 7.4.2
+
+    # "#{:success}" zwraca success
+
+## Sekcja 7.4.3
+
+    Nowy użytkownik istnieje, awatar działa poprawnie. 
+
+## Sekcja 7.4.4
+
+> 1. Write a test for the flash implemented in Section 7.4.2. How detailed you want to make your tests is up to you; a suggested ultra-minimalist template appears in Listing 7.34, which you should complete by replacing FILL_IN with the appropriate code. (Even testing for the right key, much less the text, is likely to be brittle, so I prefer to test only that the flash isn’t empty.)
+
+> 2. As noted above, the flash HTML in Listing 7.31 is ugly. Verify by running the test suite that the cleaner code in Listing 7.35, which uses the Rails content_tag helper, also works.
+
+> 3. Verify that the test fails if you comment out the redirect line in Listing 7.28.
+
+> 4. Suppose we changed @user.save to false in Listing 7.28. How does this change verify that the assert_difference block is testing the right thing?
