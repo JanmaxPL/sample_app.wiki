@@ -70,5 +70,15 @@
     updated_at: "2018-11-05 21:20:43", password_digest: "$2a$10$5gH79XNkI9Jy8cODCpsT9uqphObKQnMItuUd5Vcr80i..."> 
 
    
+## Sekcja 8.2.3
 
+> 1.Using the cookie inspector in your browser (Section 8.2.1.1), remove the session cookie and confirm that the layout 
+links revert to the non-logged-in state.
+
+    POTWIERDZONE
+
+
+> 2.Log in again, confirming that the layout links change correctly. Then quit your browser and start it again to confirm that the layout links revert to the non-logged-in state. (If your browser has a “remember where I left off” feature that automatically restores the session, be sure to disable it in this step (Box 1.1).)
+
+    POTWIERDZONE
     
