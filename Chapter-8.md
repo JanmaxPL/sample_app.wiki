@@ -23,5 +23,17 @@
  
     Wiecznie false
 
+## Sekcja 8.2.1
+
+> 1. Log in with a valid user and inspect your browser’s cookies. What is the value of the session content? Hint: If you don’t know how to view your browser’s cookies, Google for it (Box 1.1).
+
+    Zalogowanie przebiegło pomyślnie
+    Ciasteczka:
+![cookie](https://i.imgur.com/lYVop2U.jpg)
+
+> 2. What is the value of the Expires attribute from the previous exercise?
+
+    TXdQTDdlLzlmTmtPbzJ3Rm5JUVNWeFBWMXN4WnBPVFdCQWF1aTAwYytPS0NLT0ZMUk5ockJEd0xyOUVKdDNLMkJLUmZOeVJZbHhFOXNsYldBdkdaUm51REtzTG8vL09hRWRWeDZ4aEtVSFN1enRuNVVoeEk5aW90Z3ZtcmxzNEROcWkxcDZNaU8ydUMvbVZ6aDVMNUl0Yyt4VkRTdUhMU2lZYmZQSEI5ZXFJPS0tRWtJU05XTk5lNnBLTTE5NWRPSjdwdz09--e152fd5a3043d08fa05c88a79d30a239b7fe74e3
+
 
     
