@@ -21,7 +21,15 @@
 
 > 1. Using the Rails console, confirm each of the values in Table 8.2. Start with user = nil, and then use user = User.first. Hint: To coerce the result to a boolean value, use the bang-bang trick from Section 4.2.3, as in !!(user && user.authenticate('foobar')).
  
-    Wiecznie false
+    user=nil
+    => nil 
+    user=User.third
+    => #<User id: 3, name: "Tomek", email: "123@123.com", created_at: "2018-11-09 08:46:29", updated_at: "2018-11-09 
+    08:46:29", password_digest: "$2a$10$potYL5qdkCJWHH.H.hGiOegsjvAN1R.zUnhe0vMe8QC..."> 
+    !!(user && user.authenticate('foobar'))
+    => true 
+
+    #DZIAŁA !!!
 
 ## Sekcja 8.2.1
 
