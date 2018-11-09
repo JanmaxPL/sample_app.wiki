@@ -140,3 +140,6 @@ What is the MD5 hash associated with the image? <
 > 3. Verify that the test fails if you comment out the redirect line in Listing 7.28.
 
 > 4. Suppose we changed @user.save to false in Listing 7.28. How does this change verify that the assert_difference block is testing the right thing?
+
+-----------------------------
+
