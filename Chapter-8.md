@@ -35,5 +35,40 @@
 
     TXdQTDdlLzlmTmtPbzJ3Rm5JUVNWeFBWMXN4WnBPVFdCQWF1aTAwYytPS0NLT0ZMUk5ockJEd0xyOUVKdDNLMkJLUmZOeVJZbHhFOXNsYldBdkdaUm51REtzTG8vL09hRWRWeDZ4aEtVSFN1enRuNVVoeEk5aW90Z3ZtcmxzNEROcWkxcDZNaU8ydUMvbVZ6aDVMNUl0Yyt4VkRTdUhMU2lZYmZQSEI5ZXFJPS0tRWtJU05XTk5lNnBLTTE5NWRPSjdwdz09--e152fd5a3043d08fa05c88a79d30a239b7fe74e3
 
+## Sekcja 8.2.2
+
+> 1.Confirm at the console that User.find_by(id: ...) returns nil when the corresponding user doesn’t exist.
+
+
+    User.find_by(id:1)
+    User Load (0.1ms)  SELECT  "users".* FROM "users" WHERE "users"."id" = ? LIMIT ?  [["id", 1], ["LIMIT", 1]]
+    => #<User id: 1, name: "Rails Tutorial", email: "example@railstutorial.org", created_at: "2018-11-05 21:20:43", 
+    updated_at: "2018-11-05 21:20:43", password_digest: "$2a$10$5gH79XNkI9Jy8cODCpsT9uqphObKQnMItuUd5Vcr80i..."> 
+	
+    User.find_by(id:5)
+    User Load (0.1ms)  SELECT  "users".* FROM "users" WHERE "users"."id" = ? LIMIT ?  [["id", 5], ["LIMIT", 1]]
+    => nil 
+	
+> 2.In a Rails console, create a session hash with key :user_id. By following the steps in Listing 8.17, confirm that the ||= operator works as required.	
+
+    2.4.1 :001 > User.find_by(id: 1410)
+    User Load (0.1ms)  SELECT  "users".* FROM "users" WHERE "users"."id" = ? LIMIT ?  [["id", 1410], ["LIMIT", 1]]
+    => nil 
+    2.4.1 :002 > session={}
+    => {} 
+    2.4.1 :003 > session[:user_id]=nil
+    => nil 
+    2.4.1 :004 > @curent_user ||= User.find_by(id: session[:user_id])
+    User Load (0.2ms)  SELECT  "users".* FROM "users" WHERE "users"."id" IS NULL LIMIT ?  [["LIMIT", 1]]
+    => nil 
+    2.4.1 :005 > session[:user_id]=User.first.id
+    User Load (0.1ms)  SELECT  "users".* FROM "users" ORDER BY "users"."id" ASC LIMIT ?  [["LIMIT", 1]]
+    => 1 
+    2.4.1 :006 > @current_user ||= User.find_by(id: session[:user_id])                    
+    User Load (0.1ms)  SELECT  "users".* FROM "users" WHERE "users"."id" = ? LIMIT ?  [["id", 1], ["LIMIT", 1]]
+    => #<User id: 1, name: "Rails Tutorial", email: "example@railstutorial.org", created_at: "2018-11-05 21:20:43", 
+    updated_at: "2018-11-05 21:20:43", password_digest: "$2a$10$5gH79XNkI9Jy8cODCpsT9uqphObKQnMItuUd5Vcr80i..."> 
+
+   
 
     
