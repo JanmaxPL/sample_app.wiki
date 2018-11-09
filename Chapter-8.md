@@ -8,7 +8,16 @@
 
 > 2.By piping the results of rails routes to grep, list all the routes associated with the Users resource. Do the same for Sessions. How many routes does each resource have? Hint: Refer to the section on grep in Learn Enough Command Line to Be Dangerous.
 
-    #komenda grep, powrócić 
+    $ rails routes | grep users
+      signup GET    /signup(.:format)         users#new
+       users GET    /users(.:format)          users#index
+             POST   /users(.:format)          users#create
+    new_user GET    /users/new(.:format)      users#new
+    edit_user GET    /users/:id/edit(.:format) users#edit
+        user GET    /users/:id(.:format)      users#show
+             PATCH  /users/:id(.:format)      users#update
+             PUT    /users/:id(.:format)      users#update
+             DELETE /users/:id(.:format)      users#destroy
 
 ## Sekcja 8.1.2
 
