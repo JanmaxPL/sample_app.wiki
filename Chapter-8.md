@@ -81,4 +81,9 @@ links revert to the non-logged-in state.
 > 2.Log in again, confirming that the layout links change correctly. Then quit your browser and start it again to confirm that the layout links revert to the non-logged-in state. (If your browser has a “remember where I left off” feature that automatically restores the session, be sure to disable it in this step (Box 1.1).)
 
     POTWIERDZONE
+
+## Sekcja 8.2.4-8.2.5
+
+   Usunięcie "!" powoduje że test jest RED
+   Testy działają prawidłowo, tak zmiana testu powoduje zmianę wyniku.
     
