@@ -31,5 +31,24 @@ Jak porównać remember_token i remember_digest?
 
 > 1.By finding the cookie in your local browser, verify that a remember token and encrypted user id are present after logging in.
 
+    user_id:
+    Mw%3D%3D--34d2a96509cd46b9dd450bd14e3d5b4ad6d96c77
+
 > 2.At the console, verify directly that the authenticated? method defined in Listing 9.6 works correctly.
+
+    ???
+
+## Sekcja 9.1.3
+
+> 1.After logging out, verify that the corresponding cookies have been removed from your browser.
+
+    Tak, pliki cookie zniknęły
+
+## Sekcja 9.1.4
+
+> 1.Comment out the fix in Listing 9.16 and then verify that the first subtle bug is present by opening two logged-in tabs, logging out in one, and then clicking “Log out” link in the other.
+
+> 2.Comment out the fix in Listing 9.19 and verify that the second subtle bug is present by logging out in one browser and closing and opening the second browser.
+
+> 3.Uncomment the fixes and confirm that the test suite goes from red to green.
 
