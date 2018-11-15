@@ -66,7 +66,12 @@ Jak porównać remember_token i remember_digest?
 
 > 2.At the console, invent examples showing both possible behaviors of the ternary operator (Box 9.2)
 
-    #POWRÓCIĆ
+    2.4.1 :001 > abc=1
+    => 1 
+    2.4.1 :002 > abc==1 ? true : false                                                    
+    => true 
+    2.4.1 :003 > abc==2 ? true : false                                                    
+    => false 
 
 ## Sekcja 9.3.2
 
