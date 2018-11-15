@@ -48,7 +48,28 @@ Jak porównać remember_token i remember_digest?
 
 > 1.Comment out the fix in Listing 9.16 and then verify that the first subtle bug is present by opening two logged-in tabs, logging out in one, and then clicking “Log out” link in the other.
 
+    #Użytkownik w drugim oknie nadal jest zalogowany.
+
 > 2.Comment out the fix in Listing 9.19 and verify that the second subtle bug is present by logging out in one browser and closing and opening the second browser.
+
+    #Użytkownik po ponownym otwarciu przeglądarki nadal zalogowany, bug aktywny.
 
 > 3.Uncomment the fixes and confirm that the test suite goes from red to green.
 
+    #Testy green :D 
+
+## Sekcja 9.2.0
+
+> 1.By inspecting your browser’s cookies directly, verify that the “remember me” checkbox is having its intended effect.
+
+    #cookie user_id tworzy się jedynie po zaznaczeniu pola, efekt działa zgodnie z zamierzeniem. 
+
+> 2.At the console, invent examples showing both possible behaviors of the ternary operator (Box 9.2)
+
+    #POWRÓCIĆ
+
+## Sekcja 9.3.2
+
+> 1. Verify by removing the authenticated? expression in Listing 9.33 that the second test in Listing 9.31 fails, thereby confirming that it tests the right thing.
+
+    #Wszystko się zgadza, testy nie powiodły się po skomentowaniu.     
