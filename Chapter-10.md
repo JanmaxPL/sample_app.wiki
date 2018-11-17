@@ -60,6 +60,8 @@
 
 > 2.Which action could you more easily test in a browser?
 
+    #Właściwie to użytkownik zmieniając dane, korzysta z akcji update i chyba ją łatwiej przetestować w przeglądarce.
+
 ## Sekcja 10.2.3
 
 > 1.Write a test to make sure that friendly forwarding only forwards to the given URL the first time. On subsequent login attempts, the forwarding URL should revert to the default (i.e., the profile page). Hint: Add to the test in Listing 10.29 by checking for the right value of session[:forwarding_url].
