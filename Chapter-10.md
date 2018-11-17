@@ -46,9 +46,17 @@
 
 > 1.As noted above, by default before filters apply to every action in a controller, which in our cases is an error (requiring, e.g., that users log in to hit the signup page, which is absurd). By commenting out the only: hash in Listing 10.15, confirm that the test suite catches this error.
 
+    #Skomentowanie sekcji :only powoduje następujące błędy:
+    FAIL["test_valid_signup_information"
+    ...
+    Finished in 0.62695s
+    30 tests, 76 assertions, 3 failures, 0 errors, 0 skips
+
 ## Sekcja 10.2.2
 
 > 1.Why is it important to protect both the edit and update actions?
+
+    #Ponieważ chcemy zminimalizować ilość nie autoryzowanych akcji oraz konfliktów z błędnie działającej akcji.
 
 > 2.Which action could you more easily test in a browser?
 
