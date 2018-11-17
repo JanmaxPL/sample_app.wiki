@@ -56,17 +56,43 @@
 
 > 1.Why is it important to protect both the edit and update actions?
 
-    #Ponieważ chcemy zminimalizować ilość nie autoryzowanych akcji oraz konfliktów z błędnie działającej akcji.
+    # Ponieważ chcemy zminimalizować ilość nie autoryzowanych akcji 
+    # oraz konfliktów z błędnie działającej akcji.
 
 > 2.Which action could you more easily test in a browser?
 
-    #Właściwie to użytkownik zmieniając dane, korzysta z akcji update i chyba ją łatwiej przetestować w przeglądarce.
+    # Właściwie to użytkownik zmieniając dane, korzysta z akcji update 
+    # i chyba ją łatwiej przetestować w przeglądarce.
 
 ## Sekcja 10.2.3
 
 > 1.Write a test to make sure that friendly forwarding only forwards to the given URL the first time. On subsequent login attempts, the forwarding URL should revert to the default (i.e., the profile page). Hint: Add to the test in Listing 10.29 by checking for the right value of session[:forwarding_url].
 
+    #session[:forwarding_url] odwołuje się w assert_redirected
+     test "Test na spersonalizowane przekazywanie" do
+     get edit_user_path(@user)
+     log_in_as(@user)
+     assert_redirected_to edit_user_url(@user)
+     name  = "Foo Bar"
+     email = "foo@bar.com"
+     patch user_path(@user), params: { user: { name:  name,
+                                              email: email,
+                                              password:              "",
+                                              password_confirmation: "" } }
+     assert_not flash.empty?
+     assert_redirected_to @user
+     @user.reload
+     assert_equal name,  @user.name
+     assert_equal email, @user.email
+     log_in_as(@user)
+     assert_redirected_to user_url(@user)
+    end
+
 > 2.Put a debugger (Section 7.1.3) in the Sessions controller’s new action, then log out and try to visit /users/1/edit. Confirm in the debugger that the value of session[:forwarding_url] is correct. What is the value of request.get? for the new action? (Sometimes the terminal can freeze up or act strangely when you’re using the debugger; use your technical sophistication (Box 1.1) to resolve any issues.)
+
+    # serverek nie wyrabia i nie przetwarza w zadanym czasie wszystkich danych
+    (byebug) [7585] ! Terminating timed out worker: 7684
+    [7585] - Worker 0 (pid: 7834) booted, phase: 0
 
 ## Sekcja 10.3.1
 
