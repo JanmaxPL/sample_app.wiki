@@ -130,17 +130,40 @@
 
 > 1.Verify that trying to visit the edit page of another user results in a redirect as required by Section 10.2.2.
 
+    # Wszystko działa poprawnie, próba edycji innego użytkownika niż stan zalogowania powoduje 
+    # przekierowanie do strony głównej.
+
 ## Sekcja 10.3.3
 
 > 1.Confirm at the console that setting the page to nil pulls out the first page of users.
 
+    #Potwierdzam
+      >User.paginate(page: nil)
+       User Load (0.2ms)  SELECT  "users".* FROM "users" LIMIT ? OFFSET ?  [["LIMIT", 11], ["OFFSET", 0]]
+       (0.2ms)  SELECT COUNT(*) FROM "users"
+       => #<ActiveRecord::Relation [#<User id: 1, name: "Example User", 
+       email: "example@railstutorial.org", created_at: "2018-11-17 22:04:39", 
+       updated_at: "2018-11-17 22:04
+       ...
+
 > 2.What is the Ruby class of the pagination object? How does it compare to the class of User.all?
+
+    # Klasy odnoszą się do tej samej relacji:
+    >> User.paginate(page: nil).class
+    => User::ActiveRecord_Relation
+    >> User.all.class
+    => User::ActiveRecord_Relation
 
 ## Sekcja 10.3.4
 
 > 1.By commenting out the pagination links in Listing 10.45, confirm that the test in Listing 10.48 goes red.
 
+    # Skomentowany <%= will_paginate %> działa! i testy są nadal GREEN,
+    # dopiero usuniecie tych dwóch linijek powoduje zmianę testu na RED
+
 > 2.Confirm that commenting out only one of the calls to will_paginate leaves the tests green. How would you test for the presence of both sets of will_paginate links? Hint: Use a count from Table 5.2.
+
+    
 
 ## Sekcja 10.3.5
 
