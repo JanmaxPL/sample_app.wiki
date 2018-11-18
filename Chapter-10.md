@@ -169,9 +169,14 @@
 
 > 1.Comment out the render line in Listing 10.52 and confirm that the resulting tests are red.
 
+    # Finished in 1.07905s
+    # 33 tests, 106 assertions, 1 failures, 0 errors, 0 skips
+
 ## Sekcja 10.4.1
 
 > 1.By issuing a PATCH request directly to the user path as shown in Listing 10.56, verify that the admin attribute isn’t editable through the web. To be sure your test is covering the right thing, your first step should be to add admin to the list of permitted parameters in user_params so that the initial test is red.
+
+    # Test Red, potwierdzam
 
 ## Sekcja 10.4.2
 
@@ -180,3 +185,5 @@
 ## Sekcja 10.4.3
 
 > 1.By commenting out the admin user before filter in Listing 10.59, confirm that the tests go red.
+
+    # potwierdzam
