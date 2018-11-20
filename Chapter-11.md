@@ -37,6 +37,9 @@
 
 > 1.At the console, verify that the escape method in the CGI module escapes out the email address as shown in Listing 11.15. What is the escaped value of the string "Don’t panic!"?
 
+    > CGI.escape('Don’t panic!')
+    => "Don%E2%80%99t+panic%21" 
+
 ## Sekcja 11.2.2
 
 > 1.Preview the email templates in your browser. What do the Date fields read for your previews?
