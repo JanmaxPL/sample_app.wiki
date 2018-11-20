@@ -4,15 +4,34 @@
 
 > 1.Verify that the test suite is still green.
 
-> 2.Why does Table 11.2 list the _url form of the named route instead of the _path form? Hint: We’re going to use it in an email.
+    # Potwierdzam test jest zielony.
 
-## Sekcja 11.1.2
+> 2.Why does Table 11.2 list the _url form of the named route instead of the _path form? Hint: We’re going to use it in an email.
+    
+    # Prawdopodobnie ta zmiana nazwy wiąże się z tym że używać będziemy zasobów z poza domeny aplikacji.
+
+ ## Sekcja 11.1.2
 
 > 1.Verify that the test suite is still green after the changes made in this section.
 
+    # Zgadza się
+
 > 2.By instantiating a User object in the console, confirm that calling the create_activation_digest method raises a NoMethodError due to its being a private method. What is the value of the user’s activation digest?
 
+    user=User.first
+     User Load (0.2ms)  SELECT  "users".* FROM "users" ORDER BY "users"."id" ASC LIMIT ?  [["LIMIT", 1]]
+    => #<User id: 1, name: "Example User", email: "example@railstutorial.org", created_at: "2018-11-20 16:33:09", 
+     updated_at: "2018-11-20 16:33:09", password_digest: "$2a$10$bXV6K1ARk7E4GNskwcci1uIvIaRCHkRMP/RLoJ5nOFR...", 
+     remember_digest: nil, admin: true, activation_digest: "$2a$10$KXESKSDaXVlPTmg0lrUDT.6p0cY4mPeRCXl/Ux5AeJJ...", 
+     activated: true, activated_at: "2018-11-20 16:33:09"> 
+    user.create_activation_digest
+     NoMethodError: private method `create_activation_digest' called for #<User:0x007f9aac4ff878>
+     Did you mean?  restore_activation_digest!
+     from (irb):2
+
 > 3.In Listing 6.34, we saw that email downcasing can be written more simply as email.downcase! (without any assignment). Make this change to the downcase_email method in Listing 11.3 and verify by running the test suite that it works.
+
+    # Obie wersje działają poprawnie.
 
 ## Sekcja 11.2.1
 
