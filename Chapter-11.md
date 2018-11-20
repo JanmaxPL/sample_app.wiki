@@ -44,11 +44,20 @@
 
 > 1.Preview the email templates in your browser. What do the Date fields read for your previews?
 
+    # powrócić
+    ...rails/mailers/user_mailer/account_activation
+    ArgumentError in Rails::Mailers#preview
+
 ## Sekcja 11.2.3
 
 > 1.Verify that the full test suite is still green.
 
+    # Test ok
+
 > 2.Confirm that the test goes red if you remove the call to CGI.escape in Listing 11.20.
+
+    # Test Green po usunięciu linji: 
+        assert_match CGI.escape(user.email),  mail.body.encoded
 
 ## Sekcja 11.2.4
 
