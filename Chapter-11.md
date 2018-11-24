@@ -63,6 +63,41 @@
 
 > 1.Sign up as a new user and verify that you’re properly redirected. What is the content of the generated email in the server log? What is the value of the activation token?
 
+`Hi Kruk,`
+
+`Welcome to the Sample App! Click on the link below to activate your account:`
+
+`https://rails-tutorial2-mhartl.c9users.io/account_activations/G8E9izZhzR2TXgAVUVSKgg/edit?email=kruk%40abc.pl`
+
+`----==_mimepart_5bf956d07ebfa_145b1e2032842847`
+`Content-Type: text/html;`
+ `charset=UTF-8`
+`Content-Transfer-Encoding: 7bit`
+
+`<!DOCTYPE html>`
+`<html>`
+  `<head>`
+    `<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />`
+    `<style>`
+      `/* Email styles need to be inline */`
+    `</style>`
+  `</head>`
+
+  `<body>`
+    `<h1>Sample App</h1>`
+
+`<p>Hi Kruk,</p>`
+
+`<p>`
+`Welcome to the Sample App! Click on the link below to activate your account:`
+`</p>`
+
+`<a href="https://rails-tutorial2-mhartl.c9users.io/account_activations/G8E9izZhzR2TXgAVUVSKgg/edit?email=kruk%40abc.pl">Activate</a>`
+  `</body>`
+`</html>`
+
+`----==_mimepart_5bf956d07ebfa_145b1e2032842847--`
+
 > 2.Verify at the console that the new user has been created but that it is not yet activated.
 
 ## Sekcja 11.3.2
