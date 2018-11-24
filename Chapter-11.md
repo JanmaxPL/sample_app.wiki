@@ -100,6 +100,28 @@
 
 > 2.Verify at the console that the new user has been created but that it is not yet activated.
 
+    > User.paginate(page: 4)
+    ...
+    #<User id: 102, name: "Kruk", email: "kruk@abc.pl", created_at: "2018-11-24 13:49:04", 
+    updated_at: "2018-11-24 13:49:04", 
+    password_digest: "$2a$10$zypFmlBLm6Vx0mL/l/2jXeXKRK1uvJKRz/V00g/9d5d...", 
+    remember_digest: nil, admin: false, activation_digest: 
+    "$2a$10$I52BxHFz1G7C2vAsVUuZqexAJYuWGgoWErspIawd7lw...", activated: false, activated_at: nil>]> 
+
+
+    > User.where(activated: false)
+    User Load (0.2ms)  SELECT  "users".* FROM "users" WHERE "users"."activated" = ? LIMIT ?  
+    [["activated", "f"], ["LIMIT", 11]]
+    => #<ActiveRecord::Relation [#<User id: 101, name: "Jan Kowalski", email: "123@123.com",
+     created_at: "2018-11-20 18:36:58", updated_at: "2018-11-20 18:36:58", 
+     password_digest: "$2a$10$EnmRp6m4eh.aRS0RCwk7hOYNQQ7Wl.RXozioEQMjloI...", 
+     remember_digest: nil, admin: false, activation_digest: "$2a$10$fbugcmm0vUdU0mNsC.c7.uUmv4Xh9KWyyNYcOmlfLCy...", 
+     activated: false, activated_at: nil>, #<User id: 102, name: "Kruk", email: "kruk@abc.pl", created_at: "2018-11-24 
+     13:49:04", updated_at: "2018-11-24 13:49:04", password_digest: 
+     "$2a$10$zypFmlBLm6Vx0mL/l/2jXeXKRK1uvJKRz/V00g/9d5d...", 
+     remember_digest: nil, admin: false, activation_digest: "$2a$10$I52BxHFz1G7C2vAsVUuZqexAJYuWGgoWErspIawd7lw...", 
+     activated: false, activated_at: nil>]> 
+
 ## Sekcja 11.3.2
 
 > 1.Paste in the URL from the email generated in Section 11.2.4. What is the activation token?
