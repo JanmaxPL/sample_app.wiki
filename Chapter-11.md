@@ -156,7 +156,7 @@
 
       def show
           @user = User.find(params[:id])
-          redirect_to root_url and return unless (@users.activated)
+          redirect_to root_url and return unless (@user.activated)
       end
 
 ## Sekcja 11.4.0
