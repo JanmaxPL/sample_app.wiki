@@ -122,11 +122,21 @@
      remember_digest: nil, admin: false, activation_digest: "$2a$10$I52BxHFz1G7C2vAsVUuZqexAJYuWGgoWErspIawd7lw...", 
      activated: false, activated_at: nil>]> 
 
+## Sekcja 11.3.1
+
+> 1.Create and remember new user at the console. What are the user’s remember and activation tokens? What are the corresponding digests?
+
+> 2.Using the generalized authenticated? method from Listing 11.26, verify that the user is authenticated according to both the remember token and the activation token.
+
 ## Sekcja 11.3.2
 
 > 1.Paste in the URL from the email generated in Section 11.2.4. What is the activation token?
 
+    # Użytkownik aktywowany, token aktywacyjny to taki przełącznik zmieniający status aktywacji konta.
+
 > 2.Verify at the console that the User is authenticated according to the activation token in the URL from the previous exercise. Is the user now activated?
+
+    # TAK, status aktywowany
 
 ## Sekcja 11.3.3
 
