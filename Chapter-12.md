@@ -57,3 +57,18 @@ Completed 200 OK in 15ms (Views: 0.7ms | ActiveRecord: 0.2ms)
 
      Akcja 'update' nie została odnaleziona dla PasswordResetsController
 
+## Sekcja 12.3.2
+
+> 1.Follow the email link from Section 12.2.1.1 again and submit mismatched passwords to the form. What is the error message?
+
+    Password is too short (minimum is 5 characters)
+
+> 2.In the console, find the user belonging to the email link, and retrieve the value of the password_digest attribute. Now submit valid matching passwords to the form shown in Figure 12.12. Did the submission appear to work? How did it affect the value of password_digest? Hint: Use user.reload to retrieve the new value.
+
+    > User.where(name: "Kruk")
+    User Load (0.3ms)  SELECT  "users".* FROM "users" WHERE "users"."name" = ? LIMIT ?  [["name", "Kruk"], ["LIMIT", 11]]
+    => #<ActiveRecord::Relation [#<User id: 102, name: "Kruk", email: "kruk@abc.pl", created_at: "2018-11-24 13:49:04", 
+    updated_at: "2018-11-28 18:52:30", password_digest: "$2a$10$XgbiHLvMW7cKqb/mm4gl/OybceaoV8zb.lQVJ.SfFZH...", 
+    remember_digest: nil, admin: false, activation_digest: "$2a$10$I52BxHFz1G7C2vAsVUuZqexAJYuWGgoWErspIawd7lw...", 
+    activated: true, activated_at: "2018-11-24 15:39:03", reset_digest: nil, reset_sent_at: nil>]>
+
