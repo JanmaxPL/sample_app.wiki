@@ -47,6 +47,13 @@ UserMailer#password_reset: processed outbound mail in 10.1ms
   Rendered text template (0.0ms)
 Completed 200 OK in 15ms (Views: 0.7ms | ActiveRecord: 0.2ms)
 
-> 3. At the console, find the user object corresponding to the email address from the previous exercise and verify that it has valid reset_digest and reset_sent_at attributes.
+## Sekcja 12.3.1
 
+> 1.Follow the link in the email from the server log in Section 12.2.1.1. Does it properly render the form as shown in Figure 12.11?
+
+    Kod wygląda bardzo podobnie, zachowanie w przeglądarce jest podobne.
+
+> 2.What happens if you submit the form from the previous exercise?
+
+     Akcja 'update' nie została odnaleziona dla PasswordResetsController
 
