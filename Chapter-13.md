@@ -116,7 +116,7 @@
      updated_at: "2018-11-29 19:03:31">, #<Micropost id: 1, 
      content: "Lorem ipsum", user_id: 1, created_at: "2018-11-29 15:03:53", 
      updated_at: "2018-11-29 15:03:53">]> 
-   > user.destroy
+    > user.destroy
      (0.1ms)  begin transaction
      Micropost Load (0.2ms)  SELECT "microposts".* FROM "microposts" 
      WHERE "microposts"."user_id" = ? ORDER BY "microposts"."created_at" 
@@ -133,7 +133,7 @@
      6p0cY4mPeRCXl/Ux5AeJJ...", activated: true, 
      activated_at: "2018-11-20 16:33:09", 
      reset_digest: nil, reset_sent_at: nil> 
-   > User.first.microposts.find(1)
+    > User.first.microposts.find(1)
      User Load (0.1ms)  SELECT  "users".* FROM "users" 
      ORDER BY "users"."id" ASC LIMIT ?  [["LIMIT", 1]]
      Micropost Load (0.1ms)  SELECT  "microposts".* FROM "microposts" 
