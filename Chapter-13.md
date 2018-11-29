@@ -47,3 +47,41 @@
      => false 
     2.4.1 :012 > second_micropost.errors.full_messages
      => ["User must exist", "User can't be blank", "Content is too long (maximum is 140 characters)"] 
+
+## Sekcja 13.1.3
+
+> 1.Ustaw userna pierwszego użytkownika w bazie danych.Co się stanie, gdy wykonasz polecenie micropost = user.microposts.create(content: "Lorem ipsum")?
+
+    > micropost = user.microposts.create(content: "Lorem ipssum")          
+      (0.1ms)  begin transaction
+      SQL (4.8ms)  INSERT INTO "microposts" ("content", "user_id", "created_at", "updated_at") 
+      VALUES (?, ?, ?, ?)  [["content", "Lorem ipssum"], ["user_id", 1],
+      ["created_at", "2018-11-29 19:03:31.144676"], 
+      ["updated_at", "2018-11-29 19:03:31.144676"]] (7.7ms)  commit transaction
+     => #<Micropost id: 2, content: "Lorem ipssum", user_id: 1, 
+      created_at: "2018-11-29 19:03:31", updated_at: "2018-11-29 19:03:31"> 
+
+> 2.Poprzednie ćwiczenie powinno utworzyć mikropost w bazie danych.Potwierdź to, uruchamiając user.microposts.find(micropost.id).Co jeśli piszesz micropost zamiast micropost.id?
+
+    > user.microposts.find(micropost.id)
+     Micropost Load (0.2ms)  SELECT  "microposts".* FROM "microposts" 
+     WHERE "microposts"."user_id" = ? AND "microposts"."id" = ? LIMIT ?  
+     [["user_id", 1], ["id", 2], ["LIMIT", 1]]
+    => #<Micropost id: 2, content: "Lorem ipssum", user_id: 1, created_at: "2018-11-29 19:03:31", 
+     updated_at: "2018-11-29 19:03:31"> 
+
+    # Gdy nie dodamy id, to konsola wypluje błąd:
+
+     > user.microposts.find(micropost)
+     ArgumentError: You are passing an instance of ActiveRecord::Base to `find`. 
+     Please pass the id of the object by calling `.id`.
+     from (irb):7
+
+> 3.Jaka jest wartość user == micropost.user?A może user.microposts.first == micropost?
+
+     > user == micropost.user
+     => true 
+     > ser.microposts.first == micropost
+       NameError: undefined local variable or method `ser' for main:Object
+       Did you mean?  user
+       from (irb):9
