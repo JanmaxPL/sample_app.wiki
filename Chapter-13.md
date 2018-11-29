@@ -1,6 +1,6 @@
-#Rozdział 13 - Mikroposty Użytkowników
+# Rozdział 13 - Mikroposty Użytkowników
 
-##Sekcja 13.1.1
+## Sekcja 13.1.1
 
 > 1.Using Micropost.new in the console, instantiate a new Micropost object called micropost with content “Lorem ipsum” and user id equal to the id of the first user in the database. What are the values of the magic columns created_at and updated_at?
 
@@ -29,6 +29,21 @@
 
 > 1.At the console, instantiate a micropost with no user id and blank content. Is it valid? What are the full error messages?
 
-> 2.The previous exercise should have created a micropost in the database. Confirm this by running user.microposts.find(micropost.id). What if you write micropost instead of micropost.id?
+    > micropost.errors.full_messages
+    => ["User must exist", "User can't be blank", "Content can't be blank"] 
 
-> 3.What is the value of user == micropost.user? How about user.microposts.first == micropost?
+> 2.At the console, instantiate a second micropost with no user id and content that’s too long. Is it valid? What are the full error messages?
+
+    > second_micropost=Micropost.new({:content=> "Litwo Ojczyzno moja tys jak zdrowie 
+    ilesss cie trzeba cenic ten tylko sie dowie kto ci trail dziss piekno w calej 
+    twojej ozdobie widze i tessknie po tobie, pnnao ktoraj jesnej bronisz czetsochowy 
+    ty co grud zamkowy ocharaniassz cudem przed ich niewiernym ludem i ty co zess oczka 
+    me otworzyla gdy padlem po twe kolona niczym mewa zakochana za te widoki piekne i 
+    krasne doliny co zem za mlidy widywal i niczym Papkin z ognia i miecza pisal balady, 
+    teraz programistom zemm zostal i testuje znaki"})
+    => #<Micropost id: nil, content: "Litwo Ojczyzno moja tys jak zdrowie ilesss cie trz...", 
+    user_id: nil, created_at: nil, updated_at: nil> 
+    2.4.1 :011 > second_micropost.valid?
+     => false 
+    2.4.1 :012 > second_micropost.errors.full_messages
+     => ["User must exist", "User can't be blank", "Content is too long (maximum is 140 characters)"] 
