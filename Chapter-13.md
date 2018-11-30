@@ -5,14 +5,13 @@
 > 1.Using Micropost.new in the console, instantiate a new Micropost object called micropost with content “Lorem ipsum” and user id equal to the id of the first user in the database. What are the values of the magic columns created_at and updated_at?
 
     > micropost = Micropost.new({:user_id => User.first.id, :content => "Lorem ipsum"})                                                                    
-     User Load (0.2ms)  SELECT  "users".* FROM "users" ORDER BY "users"."id" ASC LIMIT ?  [["LIMIT", 1]]
+        ...
      => #<Micropost id: nil, content: "Lorem ipsum", user_id: 1, created_at: nil, updated_at: nil> 
  
 > 2.What is micropost.user for the micropost in the previous exercise? What about micropost.user.name?
 
     > micropost.user.name
-    User Load (0.2ms)  SELECT  "users".* FROM "users" WHERE "users"."id" = ? LIMIT ?  
-    [["id", 1], ["LIMIT", 1]]
+      ...
     => "Example User"
 
 > 3.Save the micropost to the database. What are the values of the magic columns now?
@@ -50,7 +49,8 @@
 
 ## Sekcja 13.1.3
 
-> 1.Ustaw userna pierwszego użytkownika w bazie danych.Co się stanie, gdy wykonasz polecenie micropost = user.microposts.create(content: "Lorem ipsum")?
+> 1.Ustaw user=User.first.Co się stanie, gdy wykonasz polecenie 
+micropost = user.microposts.create(content: "Lorem ipsum")?
 
     > micropost = user.microposts.create(content: "Lorem ipssum")          
       (0.1ms)  begin transaction
@@ -181,7 +181,8 @@
 
 > 3.Faker has a huge number of occasionally amusing applications. By consulting the Faker documentation, learn how to print out a fake university name, a fake phone number, a fake Hipster Ipsum sentence, and a fake Chuck Norris fact.
 
-    # Faker do GEM do Ruby który umożliwia generowanie fejkowych fałszywych, ale realnych danych.
+    # Faker do GEM do Ruby który umożliwia 
+    # generowanie fejkowych fałszywych, ale realnych danych.
     # Po zajrzeniu do dokumentacji dowiedziałem się jak w konsoli railsowej 
     # wygenerować takie przykładowe dane.
 
@@ -199,3 +200,12 @@
     => "Chuck Norris can compile syntax errors." #Chuck Norris może kompilować syntax erros. 
 
         
+## Sekcja 13.2.3 - Testy mikropotów
+
+> 1.Comment out the application code needed to change the two 'h1' lines in Listing 13.28 from green to red.
+    
+   # W sumie ciągle wychodzi Green
+
+> 2.Update Listing 13.28 to test that will_paginate appears only once. Hint: Refer to Table 5.2.
+
+   assert_select 'div.pagination', count:1
