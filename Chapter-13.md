@@ -142,4 +142,30 @@
      [["user_id", 2], ["id", 1], ["LIMIT", 1]]
     ActiveRecord::RecordNotFound: Couldn't find Micropost with 'id'=1 
      [WHERE "microposts"."user_id" = ?]
+
+## Sekcja 13.2.1 - Renderowanie mikropostów
+
+> 1.As mentioned briefly in Section 7.3.3, helper methods like time_ago_in_words are available in the Rails console via the helper object. Using helper, apply time_ago_in_words to 3.weeks.ago and 6.months.ago.
+
+
+    > helper.time_ago_in_words(3.weeks.ago)
+    => "21 days
+
+    > helper.time_ago_in_words(6.months.ago)
+    => "6 months"
+
+> 2.What is the result of helper.time_ago_in_words(1.year.ago)?
+
+    > helper.time_ago_in_words(1.year.ago)
+    => "about 1 year"
+
+> 3.What is the Ruby class for a page of microposts? Hint: Use the code in Listing 13.23 as your model, and call the class method on paginate with the argument page: nil.
+
+    >> @user = User.first
+         . . .
+    >> @microposts = @user.microposts.paginate(page: nil).class
+    => Micropost::ActiveRecord_AssociationRelation
+    
+## Sekcja 13.2.2 - Proste Mikroposty
+
         
