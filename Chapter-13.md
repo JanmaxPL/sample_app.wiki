@@ -182,7 +182,8 @@
 > 3.Faker has a huge number of occasionally amusing applications. By consulting the Faker documentation, learn how to print out a fake university name, a fake phone number, a fake Hipster Ipsum sentence, and a fake Chuck Norris fact.
 
     # Faker do GEM do Ruby który umożliwia generowanie fejkowych fałszywych, ale realnych danych.
-    # Po zajrzeniu do dokumentacji dowiedziałem jak w konsoli railsowej wygenerować takie przykładowe dane.
+    # Po zajrzeniu do dokumentacji dowiedziałem się jak w konsoli railsowej 
+    # wygenerować takie przykładowe dane.
 
     Faker::University.name #Generuje losowy uniwersytet
     => "Southern Washington Institute" 
