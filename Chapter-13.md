@@ -191,7 +191,8 @@
     => "265-005-8652 x91019"
 
     Faker::Hipster.sentence(1) #Losowa sentencja Hipisera z USA
-    => "Brooklyn intelligentsia asymmetrical diy deep v." #Inteligencja Bruklińska jest asymetrycznie głęboka.
+    => "Brooklyn intelligentsia asymmetrical diy deep v." 
+    #Inteligencja Bruklińska jest asymetrycznie głęboka.
 
     Faker::ChuckNorris.fact
     => "Chuck Norris can compile syntax errors." #Chuck Norris może kompilować syntax erros. 
