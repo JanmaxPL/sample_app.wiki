@@ -204,11 +204,11 @@ micropost = user.microposts.create(content: "Lorem ipsum")?
 
 > 1.Comment out the application code needed to change the two 'h1' lines in Listing 13.28 from green to red.
     
-   # W sumie ciągle wychodzi Green
+    # W sumie ciągle wychodzi Green
 
 > 2.Update Listing 13.28 to test that will_paginate appears only once. Hint: Refer to Table 5.2.
 
-   assert_select 'div.pagination', count:1
+    assert_select 'div.pagination', count:1
 
 ## Sekcja 13.3.1
 
