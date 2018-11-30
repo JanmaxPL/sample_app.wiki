@@ -209,3 +209,11 @@ micropost = user.microposts.create(content: "Lorem ipsum")?
 > 2.Update Listing 13.28 to test that will_paginate appears only once. Hint: Refer to Table 5.2.
 
    assert_select 'div.pagination', count:1
+
+## Sekcja 13.3.1
+
+> 1. Why is it a bad idea to leave a copy of logged_in_user in the Users controller?
+
+    # Ponieważ kontroler jest używany w dwóch miejscach i dobrze jest gdy 
+    # oba odnoszą się do wartości bazowej, w innym wypadku może dojść do rozjechania
+    # Ta sama zmienna może mieć dwie różne wartości.
