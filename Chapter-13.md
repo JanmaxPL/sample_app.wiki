@@ -168,4 +168,32 @@
     
 ## Sekcja 13.2.2 - Proste Mikroposty
 
+> 1.See if you can guess the result of running (1..10).to_a.take(6). Check at the console to see if your guess is right.
+
+    > (1..10).to_a.take(6)
+    => [1, 2, 3, 4, 5, 6]  
+
+> 2.Is the to_a method in the previous exercise necessary?
+
+    # Nie jest konieczne
+    > (1..10).take(6)
+    => [1, 2, 3, 4, 5, 6] 
+
+> 3.Faker has a huge number of occasionally amusing applications. By consulting the Faker documentation, learn how to print out a fake university name, a fake phone number, a fake Hipster Ipsum sentence, and a fake Chuck Norris fact.
+
+    # Faker do GEM do Ruby który umożliwia generowanie fejkowych fałszywych, ale realnych danych.
+    # Po zajrzeniu do dokumentacji dowiedziałem jak w konsoli railsowej wygenerować takie przykładowe dane.
+
+    Faker::University.name #Generuje losowy uniwersytet
+    => "Southern Washington Institute" 
+
+    Faker::PhoneNumber.phone_number #Generuje losowy numer
+    => "265-005-8652 x91019"
+
+    Faker::Hipster.sentence(1) #Losowa sentencja Hipisera z USA
+    => "Brooklyn intelligentsia asymmetrical diy deep v." #Inteligencja Bruklińska jest asymetrycznie głęboka.
+
+    Faker::ChuckNorris.fact
+    => "Chuck Norris can compile syntax errors." #Chuck Norris może kompilować syntax erros. 
+
         
