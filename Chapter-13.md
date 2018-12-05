@@ -217,3 +217,12 @@ micropost = user.microposts.create(content: "Lorem ipsum")?
     # Ponieważ kontroler jest używany w dwóch miejscach i dobrze jest gdy 
     # oba odnoszą się do wartości bazowej, w innym wypadku może dojść do rozjechania
     # Ta sama zmienna może mieć dwie różne wartości.
+
+----------------------------------------------------
+
+test/integration/site_layou_test
+Blad w linijce `assert_select "a[href=?]", signup_path`
+
+13.3.2 Nie wiem który plik trzeba zmienić.
+
+----------------------------------------------------
