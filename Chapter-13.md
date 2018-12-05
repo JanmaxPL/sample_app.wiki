@@ -267,4 +267,4 @@ Blad w linijce `assert_select "a[href=?]", signup_path`
 
 > 2.Confirm directly in the browser that the line redirect_to request.referrer || root_url can be replaced with the line redirect_back(fallback_location: root_url). (This method was added in Rails 5.)
 
-   # Tak pot ładnie zostaje usunięty i dostajemy komunikat `Micropost deleted"
+    # Tak pot ładnie zostaje usunięty i dostajemy komunikat `Micropost deleted"
