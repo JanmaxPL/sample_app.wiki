@@ -258,3 +258,13 @@ Blad w linijce `assert_select "a[href=?]", signup_path`
       WHERE (user_id = 1) ORDER BY "microposts"."created_at" DESC
     => true  
     
+
+## Sekcja 13.3.4
+
+> 1.Create a new micropost and then delete it. What are the contents of the DELETE command in the server log?
+
+    SQL (2.8ms)  DELETE FROM "microposts" WHERE "microposts"."id" = ?  [["id", 303]]
+
+> 2.Confirm directly in the browser that the line redirect_to request.referrer || root_url can be replaced with the line redirect_back(fallback_location: root_url). (This method was added in Rails 5.)
+
+   # Tak pot ładnie zostaje usunięty i dostajemy komunikat `Micropost deleted"
