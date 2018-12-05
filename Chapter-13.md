@@ -288,3 +288,11 @@ Blad w linijce `assert_select "a[href=?]", signup_path`
        get root_path
        assert_match "#{other_user.microposts.count} micropost", response.body
       end
+
+## Sekcja 13.4.1
+
+![Picture](https://i.imgur.com/jYZMut8.jpg)
+
+> 2.Following the template in Listing 13.63, write a test of the image uploader in Section 13.4. As preparation, you should add an image to the fixtures directory (using, e.g, cp app/assets/images/rails.png test/fixtures/). The additional assertions in Listing 13.63 check both for a file upload field on the Home page and for a valid image attribute on the micropost resulting from valid submission. Note the use of the special fixture_file_upload method for uploading files as fixtures inside tests.18 Hint: To check for a valid picture attribute, use the assigns method mentioned in Section 11.3.3 to access the micropost in the create action after valid submission.
+
+----------------------------------------------------------------------------
