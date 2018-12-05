@@ -267,4 +267,24 @@ Blad w linijce `assert_select "a[href=?]", signup_path`
 
 > 2.Confirm directly in the browser that the line redirect_to request.referrer || root_url can be replaced with the line redirect_back(fallback_location: root_url). (This method was added in Rails 5.)
 
-    # Tak pot ładnie zostaje usunięty i dostajemy komunikat `Micropost deleted"
+    # Tak post ładnie zostaje usunięty i dostajemy komunikat `Micropost deleted"
+
+## Sekcja 13.4
+
+> Add tests for the sidebar micropost count / Dodaj testy do paska bocznego.
+
+`test/integration/microposts_interface_test.rb`
+
+      test "micropost sidebar count" do
+       log_in_as(@user)
+       get root_path
+       assert_match "#{@user.microposts.count} microposts", response.body
+       # Użytkownik z 0 postami
+       other_user = users(:malory)
+       log_in_as(other_user)
+       get root_path
+       assert_match "0 microposts", response.body
+       other_user.microposts.create!(content: "A micropost")
+       get root_path
+       assert_match "#{other_user.microposts.count} micropost", response.body
+      end
