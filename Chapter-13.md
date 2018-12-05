@@ -226,3 +226,35 @@ Blad w linijce `assert_select "a[href=?]", signup_path`
 13.3.2 Nie wiem który plik trzeba zmienić.
 
 ----------------------------------------------------
+
+## Sekcja 13.3.3
+
+ > 1.Use the newly created micropost UI to create the first real micropost. What are the contents of the INSERT command in the server log?
+
+    INSERT INTO "microposts" ("content", "user_id", "created_at", "updated_at") VALUES (?, ?, ?, ?)  
+    [["content", "Noce Kruka najlepsze!"], ["user_id", 101], ["created_at", "2018-12-05 16:16:33.735608"], 
+    ["updated_at", "2018-12-05 16:16:33.735608"]]
+
+ > 2.In the console, set user to the first user in the database. Confirm that the values of Micropost.where("user_id = ?", user.id), user.microposts, and user.feed are all the same. Hint: It’s probably easiest to compare directly using ==.
+
+     > user=User.first
+      User Load (0.2ms)  SELECT  "users".* FROM "users" ORDER BY "users"."id" ASC LIMIT ?  [["LIMIT", 1]]
+     => #<User id: 1, name: "Example User", email: "example@railstutorial.org", 
+      created_at: "2018-11-30 18:26:24", updated_at: "2018-11-30 18:26:24", password_digest: 
+      "$2a$10$ikAdwLfUcIp3DvBDj3yWHuj6JLLX1z1ZtXfcgqnYmsK...", remember_digest: nil, admin: true, 
+      activation_digest: "$2a$10$6lQvAc.0EtyZ/hlNXo8Z6OnBQeDdg5v0PPi4yae0wkZ...", 
+      activated: true, activated_at: "2018-11-30 18:26:24", reset_digest: nil, reset_sent_at: nil> 
+    > Micropost.where("user_id = ?", user.id) == user.feed
+    => true 
+    > Micropost.where("user_id = ?", user.id) == user.microposts
+      Micropost Load (0.4ms)  SELECT "microposts".* FROM "microposts" 
+      WHERE "microposts"."user_id" = ? ORDER BY "microposts"."created_at" DESC
+      [["user_id", 1]] 
+      Micropost Load (0.3ms)  SELECT "microposts".* FROM "microposts" 
+      WHERE (user_id = 1) ORDER BY "microposts"."created_at" DESC
+    => true 
+    > user.feed == user.microposts
+      Micropost Load (0.4ms)  SELECT "microposts".* FROM "microposts" 
+      WHERE (user_id = 1) ORDER BY "microposts"."created_at" DESC
+    => true  
+    
