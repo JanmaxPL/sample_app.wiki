@@ -107,3 +107,16 @@
 
     > user.followers.count
     => 7 
+
+## Sekcja 14.2.1
+
+> 1.Using the console, confirm that User.first.followers.count matches the value expected from Listing 14.14.
+
+    > User.first.followers.count
+    => 38 
+
+> 2.Confirm that User.first.following.count is correct as well.
+
+    User.first.following.count
+    => 49 
+    # Poprawne
