@@ -102,4 +102,8 @@
 		  ON "users"."id" = "relationships"."follower_id" WHERE "relationships"."followed_id" = ?  
                   [["followed_id", 1]]
 		=> [15, 16, 17, 18, 19, 20, 21]
+
 >  2.Confirm that user.followers.count matches the number of followers you created in the previous exercise.
+
+    > user.followers.count
+    => 7 
