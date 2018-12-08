@@ -124,3 +124,12 @@
 ## Sekcja 14.2.3
 
 ![Follow](https://i.imgur.com/qFbzSX6.jpg)
+
+## Sekcja 14.2.5
+
+> 1.Unfollow and refollow /users/2 through the web. Did it work?
+
+    # Działa prawidłowo
+
+## Sekcja 14.2.6 - Following Tests
+
