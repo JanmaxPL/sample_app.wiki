@@ -120,3 +120,7 @@
     User.first.following.count
     => 49 
     # Poprawne
+
+## Sekcja 14.2.3
+
+![Follow](https://i.imgur.com/qFbzSX6.jpg)
