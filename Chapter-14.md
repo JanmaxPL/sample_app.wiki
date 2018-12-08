@@ -131,5 +131,7 @@
 
     # Działa prawidłowo
 
-## Sekcja 14.2.6 - Following Tests
+## Podsumowanie
+
+![Finish](https://i.imgur.com/gTPBWbu.jpg)
 
